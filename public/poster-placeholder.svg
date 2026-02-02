@@ -1,0 +1,14 @@
+<svg width="300" height="450" viewBox="0 0 300 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="450" fill="#141414"/>
+  <rect width="300" height="450" fill="url(#paint0_radial_0_1)"/>
+  <path d="M150 200C161.046 200 170 191.046 170 180C170 168.954 161.046 160 150 160C138.954 160 130 168.954 130 180C130 191.046 138.954 200 150 200Z" fill="#333333"/>
+  <path d="M130 250H170V230H130V250ZM130 280H170V260H130V280ZM130 310H170V290H130V310ZM110 230H120V310H110V230ZM180 230H190V310H180V230Z" fill="#333333"/>
+  <path d="M150 140C127.909 140 110 157.909 110 180C110 202.091 127.909 220 150 220C172.091 220 190 202.091 190 180C190 157.909 172.091 140 150 140ZM150 205C136.193 205 125 193.807 125 180C125 166.193 136.193 155 150 155C163.807 155 175 166.193 175 180C175 193.807 163.807 205 150 205Z" fill="#222222"/>
+  <text x="150" y="360" font-family="sans-serif" font-size="14" fill="#444444" text-anchor="middle" letter-spacing="2">NO POSTER</text>
+  <defs>
+    <radialGradient id="paint0_radial_0_1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 225) rotate(90) scale(225 150)">
+      <stop stop-color="#1F1F1F"/>
+      <stop offset="1" stop-color="#141414" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

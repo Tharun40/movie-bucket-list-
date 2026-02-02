@@ -1,0 +1,22 @@
+.watched-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .watched-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .watched-grid-container {
+        grid-template-columns: 1fr;
+        /* Stack vertically on small mobile */
+        gap: 1.5rem;
+    }
+}
